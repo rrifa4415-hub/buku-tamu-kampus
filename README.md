@@ -2,6 +2,9 @@
 
 Aplikasi buku tamu kegiatan kampus berbasis **Laravel 13** dan **MySQL**.
 
+- Repository (privat): https://github.com/rrifa4415-hub/buku-tamu-kampus
+- Panduan lengkap: [PANDUAN.md](PANDUAN.md)
+
 ## Status Pengembangan
 
 **Tahap 1 — Setup proyek (selesai)**
@@ -50,10 +53,23 @@ Aplikasi buku tamu kegiatan kampus berbasis **Laravel 13** dan **MySQL**.
 - [x] Export CSV (kompatibel Excel)
 - [x] Pengujian otomatis rekap (18 test lulus)
 
-**Tahap berikutnya (belum dikerjakan)**
+**Tahap 6 — GitHub & finalisasi (selesai)**
 
-- [ ] Push repository ke GitHub
-- [ ] Panduan penggunaan final
+- [x] Repository privat dibuat di GitHub
+- [x] Semua commit di-push ke branch `main`
+- [x] Panduan penggunaan final
+- [x] Total 18 pengujian otomatis lulus
+
+## Halaman Aplikasi
+
+| Halaman | URL |
+|---|---|
+| Daftar kegiatan (admin) | `/events` |
+| Tambah kegiatan | `/events/create` |
+| Buku tamu publik | `/buku-tamu` |
+| Form tamu per kegiatan | `/buku-tamu/{id}` |
+| Rekap semua kegiatan | `/rekap` |
+| Rekap detail + export CSV | `/events/{id}/rekap` |
 
 ## Kebutuhan
 
