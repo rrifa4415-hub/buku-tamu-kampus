@@ -20,12 +20,22 @@ Aplikasi buku tamu kegiatan kampus berbasis **Laravel 13** dan **MySQL**.
 - [x] Seeder data contoh (3 kegiatan, 10 tamu)
 - [x] Zona waktu aplikasi `Asia/Jakarta`
 
+**Tahap 3 — CRUD kegiatan (selesai)**
+
+- [x] Layout aplikasi bertema teal/oranye
+- [x] Halaman daftar kegiatan + jumlah tamu
+- [x] Form tambah kegiatan
+- [x] Form edit kegiatan
+- [x] Hapus kegiatan (dengan konfirmasi)
+- [x] Validasi input berbahasa Indonesia
+- [x] Pengujian otomatis CRUD (7 test lulus)
+
 **Tahap berikutnya (belum dikerjakan)**
 
-- [ ] Controller + route daftar kegiatan
-- [ ] CRUD kegiatan (tambah, edit, hapus)
 - [ ] Halaman form buku tamu per kegiatan
+- [ ] Simpan data tamu + validasi
 - [ ] Rekap, filter, dan statistik
+- [ ] Export CSV
 - [ ] Push repository ke GitHub
 
 ## Kebutuhan
