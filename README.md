@@ -40,13 +40,20 @@ Aplikasi buku tamu kegiatan kampus berbasis **Laravel 13** dan **MySQL**.
 - [x] Daftar tamu terbaru di halaman publik
 - [x] Pengujian otomatis buku tamu (13 test lulus)
 
+**Tahap 5 — Rekap & statistik (selesai)**
+
+- [x] Halaman rekap semua kegiatan
+- [x] Rekap detail per kegiatan
+- [x] Statistik total tamu per kategori
+- [x] Filter kategori + pencarian nama/NIM/instansi
+- [x] Pagination daftar tamu
+- [x] Export CSV (kompatibel Excel)
+- [x] Pengujian otomatis rekap (18 test lulus)
+
 **Tahap berikutnya (belum dikerjakan)**
 
-- [ ] Halaman rekap tamu per kegiatan
-- [ ] Filter kategori dan pencarian
-- [ ] Statistik jumlah tamu
-- [ ] Export CSV
 - [ ] Push repository ke GitHub
+- [ ] Panduan penggunaan final
 
 ## Kebutuhan
 

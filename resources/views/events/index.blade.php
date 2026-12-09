@@ -64,7 +64,7 @@
                                     @endif
                                 </td>
                                 <td>
-                                    <span class="count-pill">{{ $event->guests_count }}</span>
+                                    <a href="{{ route('rekap.show', $event) }}" class="count-pill" title="Lihat rekap tamu">{{ $event->guests_count }}</a>
                                 </td>
                                 <td>
                                     <div class="actions">

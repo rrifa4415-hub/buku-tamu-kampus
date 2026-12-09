@@ -36,14 +36,13 @@
                     Buku Tamu
                 </a>
 
-                <span class="nav-link disabled">
+                <a href="{{ route('rekap.index') }}" class="nav-link {{ request()->routeIs('rekap.*') ? 'active' : '' }}">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M3 3v18h18"></path>
                         <path d="M7 15l4-4 3 3 5-6"></path>
                     </svg>
                     Rekap
-                    <em>Segera</em>
-                </span>
+                </a>
             </nav>
 
             <div class="sidebar-footer">
@@ -58,7 +57,7 @@
                     <span class="topbar-eyebrow">Sistem Buku Tamu</span>
                     <span class="topbar-date">{{ now()->translatedFormat('l, d F Y') }}</span>
                 </div>
-                <span class="stage-badge">Tahap 4 &middot; Buku Tamu</span>
+                <span class="stage-badge">Tahap 5 &middot; Rekap &amp; Statistik</span>
             </header>
 
             <main class="content">
