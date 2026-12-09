@@ -12,12 +12,19 @@ Aplikasi buku tamu kegiatan kampus berbasis **Laravel 13** dan **MySQL**.
 - [x] Migration bawaan Laravel dijalankan
 - [x] Repository Git diinisialisasi
 
+**Tahap 2 — Database & model (selesai)**
+
+- [x] Migration tabel `events` dan `guests`
+- [x] Model `Event` dan `Guest` + relasi Eloquent
+- [x] Factory untuk data uji
+- [x] Seeder data contoh (3 kegiatan, 10 tamu)
+- [x] Zona waktu aplikasi `Asia/Jakarta`
+
 **Tahap berikutnya (belum dikerjakan)**
 
-- [ ] Migration tabel `events` dan `guests`
-- [ ] Model + relasi Eloquent
-- [ ] CRUD kegiatan
-- [ ] Form buku tamu per kegiatan
+- [ ] Controller + route daftar kegiatan
+- [ ] CRUD kegiatan (tambah, edit, hapus)
+- [ ] Halaman form buku tamu per kegiatan
 - [ ] Rekap, filter, dan statistik
 - [ ] Push repository ke GitHub
 
