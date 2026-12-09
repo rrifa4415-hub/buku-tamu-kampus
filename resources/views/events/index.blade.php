@@ -68,6 +68,12 @@
                                 </td>
                                 <td>
                                     <div class="actions">
+                                        @if ($event->isActive())
+                                            <a href="{{ route('guests.create', $event) }}" class="btn btn-primary btn-sm">Buku Tamu</a>
+                                        @else
+                                            <a href="{{ route('guests.create', $event) }}" class="btn btn-ghost btn-sm">Lihat Tamu</a>
+                                        @endif
+
                                         <a href="{{ route('events.edit', $event) }}" class="btn btn-ghost btn-sm">Edit</a>
 
                                         <form action="{{ route('events.destroy', $event) }}" method="POST" onsubmit="return confirm('Hapus kegiatan ini? Semua data tamu terkait juga akan terhapus.');">

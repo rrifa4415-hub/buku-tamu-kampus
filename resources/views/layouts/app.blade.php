@@ -28,14 +28,13 @@
                     Kegiatan
                 </a>
 
-                <span class="nav-link disabled">
+                <a href="{{ route('guests.index') }}" class="nav-link {{ request()->routeIs('guests.*') ? 'active' : '' }}">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
                         <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
                     </svg>
                     Buku Tamu
-                    <em>Segera</em>
-                </span>
+                </a>
 
                 <span class="nav-link disabled">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -59,7 +58,7 @@
                     <span class="topbar-eyebrow">Sistem Buku Tamu</span>
                     <span class="topbar-date">{{ now()->translatedFormat('l, d F Y') }}</span>
                 </div>
-                <span class="stage-badge">Tahap 3 &middot; CRUD Kegiatan</span>
+                <span class="stage-badge">Tahap 4 &middot; Buku Tamu</span>
             </header>
 
             <main class="content">
